@@ -193,7 +193,7 @@ export class AuthController {
       sameSite: 'strict',
       secure:
         this.configService.get('NODE_ENV', { infer: true }) === 'production',
-      path: '/api/auth',
+      path: '/neocrown/api/auth',
     }
   }
 
